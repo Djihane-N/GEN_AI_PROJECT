@@ -1,0 +1,136 @@
+# Benchmark: phi4-mini
+
+## 1. Response time (5 runs each)
+| Activity | Mean time (s) | Min | Max | Mean tokens | Tokens/s |
+|---|---|---|---|---|---|
+| Conversation | 3.0 | 2.1 | 4.4 | 26 | 9.6 |
+| Text correction | 9.9 | 8.3 | 11.8 | 102 | 10.6 |
+| Vocabulary | 11.3 | 8.6 | 15.1 | 107 | 9.8 |
+
+## 2. Memory used by the loaded model (ollama ps)
+phi4-mini:latest: total 3.11 GB, GPU 0.00 GB, RAM 3.11 GB
+
+## 3. Temperature (3 runs each)
+| Temperature | Different answers | Mean tokens | Mean time (s) |
+|---|---|---|---|
+| 0.0 | 1/3 | 81 | 8.5 |
+| 0.4 | 3/3 | 82 | 7.9 |
+| 1.0 | 3/3 | 102 | 10.1 |
+
+## 4. History length
+| Previous messages | Time (s) | Tokens | Tokens/s |
+|---|---|---|---|
+| 0 | 2.2 | 17 | 11.7 |
+| 4 | 3.9 | 28 | 11.3 |
+| 10 | 4.3 | 21 | 9.6 |
+
+## Answers to check by hand
+
+--- temperature 0.0 ---
+**Meaning:** A place where books, movies, and other items are stored and borrowed.
+
+**Part of Speech:** Noun
+
+**School Example 1:** "Let's go to the library after school to read some books."
+
+**School Example 2:** "We need to return these DVDs to the library by Friday."
+
+**Synonym 1:** Bookstore
+
+**Synonym 2:** Archive
+--- temperature 0.0 ---
+**Meaning:** A place where books, movies, and other items are stored and borrowed.
+
+**Part of Speech:** Noun
+
+**School Example 1:** "Let's go to the library after school to read some books."
+
+**School Example 2:** "We need to return these DVDs to the library by Friday."
+
+**Synonym 1:** Bookstore
+
+**Synonym 2:** Archive
+--- temperature 0.0 ---
+**Meaning:** A place where books, movies, and other items are stored and borrowed.
+
+**Part of Speech:** Noun
+
+**School Example 1:** "Let's go to the library after school to read some books."
+
+**School Example 2:** "We need to return these DVDs to the library by Friday."
+
+**Synonym 1:** Bookstore
+
+**Synonym 2:** Archive
+--- temperature 0.4 ---
+**Meaning:** A place where people can borrow books, movies, and other items.
+
+**Part of Speech:** Noun
+
+**School Example 1:** "The library is closed on Sunday."
+
+**School Example 2:** "She borrowed a book from the library."
+
+**Synonym 1:** Bookstore (a place where you buy books)
+
+**Synonym 2:** Archive (a place where you store records and documents)
+--- temperature 0.4 ---
+**Meaning:** A place where books, movies, and other media are kept for people to borrow.
+
+**Part of Speech:** Noun
+
+**School Example 1:** "The library has many interesting books about space."
+
+**School Example 2:** "We can borrow a DVD from the library for our school project."
+
+**Synonym 1:** Archive
+
+**Synonym 2:** Repository
+--- temperature 0.4 ---
+**Meaning**: A place where people go to borrow books, movies, and other items.
+
+**Part of Speech**: Noun
+
+**School Examples**:
+1. "Our school library has many interesting books."
+2. "I went to the library after school to study for my exams."
+
+**Synonyms**:
+1. "Bookstore"
+2. "Bookshop"
+--- temperature 1.0 ---
+Meaning: A place where books, movies, music, and other resources are kept for people to borrow or read.
+
+Part of speech: Noun
+
+School examples: 
+1. In the library, we can find books for every subject we study in school.
+2. Our teacher told us that the library has a great collection of newspapers and magazines.
+
+Synonyms: 
+1. Bookstore
+2. Archive
+--- temperature 1.0 ---
+**Meaning:** A library is a place where people can borrow books and other materials like CDs, DVDs, or magazines.
+
+**Part of Speech:** Noun
+
+**School Example 1:** Mrs. Smith's class goes to the library after school to do their homework.
+
+**School Example 2:** The library at Lincoln Middle School has computers for students to use.
+
+**Synonym 1:** Bookshelf (a place where books are stored, not exactly the same as a library)
+
+**Synonym 2:** Bookstore (a place where books are for sale, not for borrowing like in a library)
+--- temperature 1.0 ---
+**Meaning:** A place where you can borrow or read books, movies, and other items.
+
+**Part of Speech:** Noun
+
+**School Example 1:** At the library, students can read books and learn new things.
+
+**School Example 2:** The library is a quiet place to study for exams.
+
+**Synonym 1:** Bookstore - A place where you can buy books instead of borrowing.
+
+**Synonym 2:** Archive - A collection of historical documents or records.

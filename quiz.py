@@ -207,7 +207,7 @@ def generate_quiz(topic, tries=3):
     system_prompt = (
         
         "You are a careful English teacher and quiz writer. "
-        "You create accurate English questions for A2-B1 students. "
+        "You create accurate English questions for B1–B2 students. "
         "Use clear, natural English and school-related contexts. "
         "Every question must have exactly one correct answer. "
         "Never invent incorrect grammar explanations. "
@@ -230,7 +230,7 @@ GENERAL REQUIREMENTS:
 5. The "answer" must be an exact copy of the correct option.
 6. Every question must have a short and accurate explanation.
 7. Do not repeat questions or use nearly identical sentences.
-8. Use simple, natural English suitable for A2-B1 students.
+8. Use simple, natural English suitable for B1–B2 students.
 9. Use school-related or everyday-life examples.
 10. Do not include answers outside the JSON.
 11. Do not include Markdown or text before or after the JSON.
@@ -269,6 +269,8 @@ Generate the questions now.
 
                 if not is_valid(q, topic):
                     continue
+                q["answer"] = q["answer"].strip()
+                q["options"] = [o.strip() for o in q["options"]]
 
                 # Avoid duplicate questions across attempts.
                 signature = re.sub(

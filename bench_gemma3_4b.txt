@@ -1,0 +1,175 @@
+# Benchmark: gemma3:4b
+
+## 1. Response time (5 runs each)
+| Activity | Mean time (s) | Min | Max | Mean tokens | Tokens/s |
+|---|---|---|---|---|---|
+| Conversation | 7.2 | 6.3 | 9.9 | 68 | 10.6 |
+| Text correction | 17.7 | 15.9 | 18.9 | 180 | 10.6 |
+| Vocabulary | 13.9 | 12.5 | 15.5 | 141 | 10.7 |
+
+## 2. Memory used by the loaded model (ollama ps)
+gemma3:4b: total 2.89 GB, GPU 0.00 GB, RAM 2.89 GB
+
+## 3. Temperature (3 runs each)
+| Temperature | Different answers | Mean tokens | Mean time (s) |
+|---|---|---|---|
+| 0.0 | 1/3 | 138 | 13.2 |
+| 0.4 | 3/3 | 143 | 13.8 |
+| 1.0 | 3/3 | 141 | 13.6 |
+
+## 4. History length
+| Previous messages | Time (s) | Tokens | Tokens/s |
+|---|---|---|---|
+| 0 | 9.4 | 68 | 10.0 |
+| 4 | 7.9 | 41 | 10.2 |
+| 10 | 9.0 | 26 | 9.9 |
+
+## Answers to check by hand
+
+--- temperature 0.0 ---
+Okay, let’s learn about the word “library”!
+
+**Meaning:** A library is a place where you can borrow books and other things to read. It’s like a big room full of stories and information.
+
+**Part of Speech:** Noun (it’s a thing – a place)
+
+**School Examples:**
+1.  We go to the library to borrow books for our English project.
+2.  The librarian helps us find books in the library. 
+
+**Synonyms:**
+1.  Reading room
+2.  Bookstore (sometimes, bookstores sell books too!) 
+
+Do you want to learn about another word now?
+--- temperature 0.0 ---
+Okay, let’s learn about the word “library”!
+
+**Meaning:** A library is a place where you can borrow books and other things to read. It’s like a big room full of stories and information.
+
+**Part of Speech:** Noun (it’s a thing – a place)
+
+**School Examples:**
+1.  We go to the library to borrow books for our English project.
+2.  The librarian helps us find books in the library. 
+
+**Synonyms:**
+1.  Reading room
+2.  Bookstore (sometimes, bookstores sell books too!) 
+
+Do you want to learn about another word now?
+--- temperature 0.0 ---
+Okay, let’s learn about the word “library”!
+
+**Meaning:** A library is a place where you can borrow books and other things to read. It’s like a big room full of stories and information.
+
+**Part of Speech:** Noun (it’s a thing – a place)
+
+**School Examples:**
+1.  We go to the library to borrow books for our English project.
+2.  The librarian helps us find books in the library. 
+
+**Synonyms:**
+1.  Reading room
+2.  Bookstore (sometimes, bookstores sell books too!) 
+
+Do you want to learn about another word now?
+--- temperature 0.4 ---
+Okay, let’s learn about the word “library”!
+
+**Meaning:** A library is a place where you can borrow books and other things to read. It’s a building full of books!
+
+**Part of Speech:** Noun (it’s a thing – a place)
+
+**School Examples:**
+1.  We go to the library to borrow books for our research projects.
+2.  The school library has a quiet area where we can study.
+
+**Synonyms:**
+1.  Bookstore (a place where you buy books, but you can also borrow from a library)
+2.  Reading room (a room for reading, often in a library) 
+
+Do you want to learn about another word now?
+--- temperature 0.4 ---
+Okay, let’s learn about the word “library”!
+
+**Meaning:** A library is a place where you can borrow books and other things to read. 
+
+**Part of Speech:** Noun (it’s a *place*)
+
+**School Examples:**
+1.  We go to the library to borrow books for our English project.
+2.  The librarian helps us find books in the library. 
+
+**Synonyms:**
+1.  Reading room
+2.  Bookstore (sometimes, but a library is for borrowing) 
+
+Do you want to learn another word now?
+--- temperature 0.4 ---
+Okay, let’s learn about the word “library”!
+
+**Meaning:** A library is a place where you can borrow books and other things to read. It’s like a big collection of stories and information.
+
+**Part of Speech:** Noun (it’s a thing – a place)
+
+**School Examples:**
+1.  We go to the library to borrow books for our English project.
+2.  The librarian helps us find books in the library. 
+
+**Synonyms:**
+1.  Bookshop (a place to buy books, but you don't usually borrow)
+2.  Reading room (a room for reading) 
+
+Do you want to learn another word now?
+--- temperature 1.0 ---
+Okay, let’s learn about the word “library”!
+
+**Meaning:** A library is a place where you can borrow books and other things to read. 
+
+**Part of Speech:** Noun (it’s a *place*)
+
+**School Examples:**
+1.  We go to the library to find books for our research project.
+2.  The library has computers we can use for studying.
+
+**Synonyms:**
+1.  Bookshop (a place where you buy books, but you can also borrow from a library)
+2.  Reading Room (a room in a library specifically for reading) 
+
+Do you want to learn about another word now?
+--- temperature 1.0 ---
+Okay, let's learn about the word "library"!
+
+**Meaning:** A library is a place where you can borrow books and other things to read. It’s a room or building full of books.
+
+**Part of Speech:** Noun (a thing) – it’s a place.
+
+**School Examples:**
+
+1.  We go to the library to borrow books for our English project.
+2.  The librarian helps us find books in the library.
+
+**Synonyms:**
+
+1.  Reading room
+2.  Bookstore (sometimes a library sells books too!)
+
+Do you want to learn about another word now?
+--- temperature 1.0 ---
+Okay, let’s learn about the word “library”!
+
+**Meaning:** A library is a place where you can borrow books and other things to read. It’s like a big room full of stories and information.
+
+**Part of Speech:** Noun (it’s a thing – a place)
+
+**School Examples:**
+1.  You go to the library to study for your English exam.
+2.  Your class might visit the library to borrow books for a project.
+
+
+**Synonyms:**
+1.  Reading room 
+2.  Bookshop (a place to buy books, but you can also borrow from it)
+
+Do you want to learn about another word now?

@@ -14,6 +14,7 @@ ACTIVITIES = {
     "Exercises": ("edit_note", "Name a topic, answer, then get corrections.", "past simple"),
     "Grammar Coach": ("school", "Ask about a rule, then practise it.", "Explain the Present Perfect"),
     "Writing Assistant": ("stylus_note", "Plan and write a text one step at a time.", "Help me write an email to my teacher"),
+        "Reading": ("menu_book", "Read a short text, then answer questions.", "Give me a text about a school trip."),
 }
 
 st.set_page_config(page_title="English Buddy", page_icon=":material/school:", layout="centered")

@@ -17,6 +17,7 @@ INPUTS = {
     "Exercises": "past simple",
     "Grammar Coach": "Explain the Present Perfect",
     "Writing Assistant": "Help me write an email to my teacher",
+    "Reading": "school trip",
 }
 report = []
 
